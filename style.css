@@ -1,0 +1,78 @@
+:root {
+    --bg: #f8f9fa;
+    --accent: #4a90e2;
+    --text: #333;
+    --done: #a0a0a0;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: var(--bg);
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.app-card {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.progress-wrapper {
+    height: 8px;
+    background: #eee;
+    border-radius: 4px;
+    overflow: hidden;
+    margin: 1rem 0 0.5rem;
+}
+
+#progress-bar {
+    height: 100%;
+    background: var(--accent);
+    width: 0%;
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    transition: 0.2s;
+}
+
+.task-item.completed span {
+    text-decoration: line-through;
+    color: var(--done);
+}
+
+#todo-form {
+    display: flex;
+    margin-top: 2rem;
+}
+
+#todo-input {
+    flex: 1;
+    border: 1px solid #ddd;
+    border-radius: 6px 0 0 6px;
+    padding: 10px;
+}
+
+button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 0 6px 6px 0;
+    padding: 0 15px;
+    cursor: pointer;
+}
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+

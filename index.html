@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow | Minimal Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-card">
+        <header>
+            <h1>Daily Focus</h1>
+            <div class="progress-wrapper">
+                <div id="progress-bar"></div>
+            </div>
+            <p id="progress-stats">0% complete</p>
+        </header>
+
+        <ul id="task-list"></ul>
+
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="Add a study task..." required maxlength="60">
+            <button type="submit">+</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
